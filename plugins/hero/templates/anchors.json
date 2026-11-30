@@ -1,0 +1,30 @@
+{
+  "challenge_title": {
+    "xy": [
+      120,
+      14
+    ],
+    "threshold": 0.82
+  },
+  "challenge_button": {
+    "xy": [
+      900,
+      470
+    ],
+    "threshold": 0.82
+  },
+  "rewards_bag": {
+    "xy": [
+      457,
+      409
+    ],
+    "threshold": 0.82
+  },
+  "rewards_continue": {
+    "xy": [
+      446,
+      548
+    ],
+    "threshold": 0.82
+  }
+}

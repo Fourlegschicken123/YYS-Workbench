@@ -1,0 +1,72 @@
+{
+  "event_title": {
+    "xy": [
+      120,
+      15
+    ],
+    "threshold": 0.77
+  },
+  "own_empty": {
+    "xy": [
+      115,
+      120
+    ],
+    "threshold": 0.77
+  },
+  "summon": {
+    "xy": [
+      918,
+      470
+    ],
+    "threshold": 0.77
+  },
+  "shared": {
+    "xy": [
+      116,
+      301
+    ],
+    "threshold": 0.77
+  },
+  "challenge": {
+    "xy": [
+      910,
+      482
+    ],
+    "threshold": 0.77
+  },
+  "assemble": {
+    "xy": [
+      202,
+      124
+    ],
+    "threshold": 0.77
+  },
+  "friends_title": {
+    "xy": [
+      573,
+      84
+    ],
+    "threshold": 0.77
+  },
+  "invite": {
+    "xy": [
+      592,
+      449
+    ],
+    "threshold": 0.77
+  },
+  "victory_damage": {
+    "xy": [
+      459,
+      250
+    ],
+    "threshold": 0.77
+  },
+  "victory_total": {
+    "xy": [
+      197,
+      425
+    ],
+    "threshold": 0.77
+  }
+}

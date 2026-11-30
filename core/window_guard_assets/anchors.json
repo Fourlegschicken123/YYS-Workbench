@@ -1,0 +1,23 @@
+{
+  "title": {
+    "xy": [
+      421,
+      39
+    ],
+    "threshold": 0.8
+  },
+  "reject_text": {
+    "xy": [
+      746,
+      459
+    ],
+    "threshold": 0.8
+  },
+  "reject_icon": {
+    "xy": [
+      677,
+      454
+    ],
+    "threshold": 0.8
+  }
+}

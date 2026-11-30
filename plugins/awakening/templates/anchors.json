@@ -1,0 +1,52 @@
+{
+  "challenge_title": {
+    "xy": [
+      116,
+      14
+    ],
+    "threshold": 0.78
+  },
+  "challenge_button": {
+    "xy": [
+      906,
+      477
+    ],
+    "threshold": 0.78
+  },
+  "popup_eye": {
+    "xy": [
+      465,
+      172
+    ],
+    "threshold": 0.78,
+    "mask": "diamond_border"
+  },
+  "popup_label": {
+    "xy": [
+      425,
+      282
+    ],
+    "threshold": 0.78
+  },
+  "rewards_bag": {
+    "xy": [
+      431,
+      404
+    ],
+    "threshold": 0.78
+  },
+  "rewards_continue": {
+    "xy": [
+      445,
+      548
+    ],
+    "threshold": 0.78
+  },
+  "rewards_time": {
+    "xy": [
+      117,
+      459
+    ],
+    "threshold": 0.78
+  }
+}
